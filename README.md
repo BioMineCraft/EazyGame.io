@@ -1,0 +1,2 @@
+# EazyGame.io
+Eazy MiniGames
